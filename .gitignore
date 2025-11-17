@@ -1,0 +1,64 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Build outputs
+/dist/
+/build/
+/coverage/
+/.next/
+/.parcel-cache/
+/.turbo/
+/.cache/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Env files
+.env
+.env.*
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# VSCode settings backup
+.history/
+
+# Misc
+dist-*
+coverage/
+
+# Frontend build
+FrontEnd/dist/
+FrontEnd/build/
+
+# Backend build
+BackEnd/dist/
+BackEnd/build/
+
+# Ignore local credentials and secrets
+*.key
+*.pem
+
+# Ignore compiled binary modules
+*.node
+
+# Optional lock files (uncomment to ignore)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
